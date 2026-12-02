@@ -63,11 +63,14 @@ Keep every device **unplugged from the wall** until all cables are connected.
 
 ## Step 1: Prep the dais
 
-1. **Canvas covering.** Staple the large canvas covering over the dais first, so you don't have to work around the AV equipment afterwards.
+1. **Canvas covering.** Staple the large canvas covering (14 x 12) over the dais first, along the top and below the speaker, so you don't have to work around the AV equipment afterwards.
 2. **Speakers.** Place the speakers in the upper openings (cubbies), one on each side, with the wires hanging down.
 3. **Side table.** Find the low white side table that holds the AV equipment next to the assistant teachers' seats. Place it just in front of the dais.
 4. **Power strip.** Put a power strip on or beside the table to plug everything into. Do not plug it into the wall yet.
 5. **Mic stand.** Find the mic stand in the closet and set the wired microphone on it.
+
+![Dais with canvas, side table with AV stack, mic stand and projector table](../../../assets/05476140613c.png)
+*Dais with canvas, side table with AV stack, mic stand and projector table*
 
 ## Step 2: Stack the devices
 
@@ -90,6 +93,11 @@ These are RCA (phono) cables, with a yellow and a white plug. Connect each sourc
 
 The knob on the front of the amplifier says "input 1, 2, 3" or "DVD" or similar. The label only matches the device if you connected the cable to that input at the back. **Test every input** before the first session to confirm each one plays the right device.
 
+Input numbers used previously (confirm on site): Mini Disc player to input 1, DVD player to input 2, phone to input 3, microphone to Phono In.
+
+![Back of the amplifier (inputs 1-4, Phono In, speaker terminals), DVD player and Mini Disc player](../../../assets/fce89472c697.png)
+*Back of the amplifier (inputs 1-4, Phono In, speaker terminals), DVD player and Mini Disc player*
+
 ## Step 4: Connect cables OUT of the amplifier
 
 The back of the amplifier has an "out" set of jacks and speaker terminals marked L and R.
@@ -111,6 +119,9 @@ The projector is used for evening discourse DVDs.
 5. Pull down the screen.
 6. Adjust the projector's height and aim so the picture fills the screen. Do this once, then mark it (see below).
 7. Check that students behind the projector can see over it. The screen is high, so this is usually fine.
+
+![Projector on the round wooden table](../../../assets/1228b35e97b2.png)
+*Projector on the round wooden table*
 
 ### Spiking (marking positions)
 
@@ -177,3 +188,9 @@ Every input has a different volume level. Switching from the Mini Disc player to
 - Confirm how the microphone connects (a phono input with an adapter, or a mic jack).
 - Find out how to use the centre's built-in amplifier and speakers, as a possible backup.
 - Add photos of the finished setup.
+- The old Audio & Video page said S-Video from the DVD to the projector; the call said VGA. This page uses VGA. Confirm.
+- The old page had the speakers above the fireplace; this page says the upper cubbies. Confirm they are the same place.
+- The old page had this QR code; its target is not recorded. Confirm what it links to or remove it.
+
+![QR code (from the old Audio & Video page)](../../../assets/96b62d378f4e.png)
+*QR code (from the old Audio & Video page)*
