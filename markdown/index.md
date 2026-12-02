@@ -44,13 +44,13 @@ Please review [Server Health Protocols](https://santosa.dhamma.org/wp-content/up
 
 8am, 2:30pm, 7pm  (might be a bit adjusted on setup days)
 
-Contact us (starting Suday 12/20/25):
+Contact us (starting Sunday 12/20/25):
 
 707-874-0226
 
 ## What to Bring with you
 
-- Bring TWO COVID-19 / Flu A&B 3-in-1 tests to take upon arrival and Day 4. You can purchase your tests [online](https://www.amazon.com/INDICAID-COVID-19-Antigen-Accurate-Eligible/dp/B0FDGM96ZX) or at any drugstore or purchase them from us for $17 for two tests. Take test and show negative result when you check-in at the registration table. Or please bring a photo of the negative test taken within 24-hours to be shown at registration.
+- If you are only staying for Setup, bring 1 COVID-19 / Flu A&B 3-in-1 tests to take upon arrival. If staying after to sit or serve please bring 2 tests to take upon arrival and 4 days later. You can purchase your tests [online](https://www.amazon.com/INDICAID-COVID-19-Antigen-Accurate-Eligible/dp/B0FDGM96ZX) or at any drugstore or purchase them from us for $17 for two tests. Take test and show negative result when you check-in at the registration table. Or please bring a photo of the negative test taken within 24-hours to be shown at registration.
 - Bedding (pillow / blanket / sheet), clothes, towels, toiletries etc.   Please note that there are NO linens/pillows available on site as it's not an established Dhamma Center.
 - Flashlights (extra batteries), warm jacket / sweater, umbrella / rain jacket / gloves (rain forecasted)
 - Ear Plugs (if you prefer)
