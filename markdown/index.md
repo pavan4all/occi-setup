@@ -20,7 +20,7 @@ Occidental Course 2026-27
 
 Registration opens : 10/17
 
-Day -2 : December 20th, Sun, (after 9am)
+Day -2 : December 20th, Sun, (after 10am)
 
 Day -1 :  December 21st, Mon
 
