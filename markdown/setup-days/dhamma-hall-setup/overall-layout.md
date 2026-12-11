@@ -1,7 +1,5 @@
 # Overall Layout
 
-![](../../../assets/6428e1c488d3.png)
-
 - When should this be done:   Day -2 start.  This task will take both days at least to complete including all the different parts of the hall.
 - How many people needed:  10-12 at least with 2-3 leads guiding the rest of the team.
 - Tools and materials needed:  Measuring tape, brooms to clean floors, painters tape, printed copies of the schematic.

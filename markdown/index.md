@@ -4,8 +4,6 @@
 
 Setup and Cleanup Server Information
 
-![](../assets/83e54f505cca.png)
-
 This page is intended for servers who are attending the Setup and/or Cleanup part (different from serving the course) of the Occidental Course. 
 
 Only Old Students who have completed a ten-day course may come early for giving service for Set Up

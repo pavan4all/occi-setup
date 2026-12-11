@@ -190,7 +190,3 @@ Every input has a different volume level. Switching from the Mini Disc player to
 - Add photos of the finished setup.
 - The old Audio & Video page said S-Video from the DVD to the projector; the call said VGA. This page uses VGA. Confirm.
 - The old page had the speakers above the fireplace; this page says the upper cubbies. Confirm they are the same place.
-- The old page had this QR code; its target is not recorded. Confirm what it links to or remove it.
-
-![QR code (from the old Audio & Video page)](../../../assets/96b62d378f4e.png)
-*QR code (from the old Audio & Video page)*

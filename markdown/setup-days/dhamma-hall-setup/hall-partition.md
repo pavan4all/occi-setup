@@ -2,8 +2,6 @@
 
 # Partition Setup
 
-![](../../../assets/d068835d3783.png)
-
 - When should this be done:   Day -2.  Make sure you review all the materials first before start assembling. The new numbering system in the Youtube video will help position the pieces at the right spot and that will make it easier.
 - How many people needed:  6 approx.  Usually we have limited tools, so more people won't help because of limited tools
 - Tools and materials needed:  Toolbox, wrench, ladder, instructions

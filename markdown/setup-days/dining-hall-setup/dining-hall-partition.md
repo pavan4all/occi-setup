@@ -1,7 +1,5 @@
 # Dining Hall Partition
 
-![](../../../assets/0cfb1ba256cb.png)
-
 - When should this be done:   Day -2.  We will need basic tables for initial dining on the first day, however this will need to be updated on Day -1 as the partitions are being built and the sections are laid out properly.
 - How many people needed:  8 folks approx for dining tables.  2-3 people for dining partitions.
 - Tools and materials needed:  Measuring Tape, toolbox and wrenches for the dining hall partition

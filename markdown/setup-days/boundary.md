@@ -2,8 +2,6 @@
 
 # Boundary Setup Details
 
-![](../../assets/2c0863cd7bee.png)
-
 This page outlines the essential procedures for setting up and managing course boundaries, ensuring a clear and safe environment for all participants and staff. 
 
 See Diagram Below for additional details
